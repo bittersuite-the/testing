@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(./photos/tahoe.png);
+    background-size: cover;
+    background-color: black;
+}
+.container{
+     width: 100%;
+  max-width: 1550px; 
+  margin: 0 auto;
+}
+.main-div-tests{
+     display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  padding: 40px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.main-div-tests::-webkit-scrollbar {
+    display: none;
+}
+.question {
+  width: 580px;
+  height: 260px;
+  padding: 30px;
+  border-radius: 40px;
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  margin-top: 300px;
+  flex: 0 0 655px;
+  scroll-snap-align: start;
+}
+
+.question::before {
+  position: absolute;
+  background: inherit;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.04);
+  filter: brightness(1.12) contrast(1.05);
+  opacity: 0.22;
+  pointer-events: none;
+}
+.h1-question{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+font-weight: 500;
+font-size: 24px;
+color: aliceblue;
+}
+.all-options{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+label{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    color: azure;
+    padding-left: 6px;
+}
+input{
+    width: 20px;
+    height: 20px;
+}
+.options{
+    display: flex;
+    align-items: center;
+}
+.btn{
+    background-color: #4A90CE;
+    color: #B5E2E9;
+    width: 140px;
+    height: 56px;
+    border-radius: 99px;
+    font-size: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    border: none;
+    margin-top: 200px;
+}
+.result{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #ffffff;
+    font-size: 20px;
+    margin-top: 214px;
+    font-weight: 500;
+}
+.btn-answer{
+    display: flex;
+    gap: 30px;
+}
